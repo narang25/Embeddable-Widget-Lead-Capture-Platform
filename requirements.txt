@@ -1,0 +1,9 @@
+fastapi[standard]
+uvicorn[standard]
+pydantic[email]
+python-jose[cryptography]
+passlib[bcrypt]
+aiosqlite
+httpx
+pytest
+pytest-asyncio
